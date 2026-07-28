@@ -1,9 +1,5 @@
-import { renderTickets, setupCreateForm } from './tickets.js';
-
-function initApp() {
-  renderTickets();
-  setupCreateForm();
-}
+import './style.css';
+import { initApp } from './tickets.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   initApp();
